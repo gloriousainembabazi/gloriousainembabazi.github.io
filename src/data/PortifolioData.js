@@ -33,7 +33,7 @@ export const portfolioData = {
             description: "Personal portfolio website built with React and Tailwind CSS.",
             tech: ["React", "Tailwind CSS", "JavaScript"],
             image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=250&fit=crop",
-            github: "https://github.com/gloriousainembabazi/gloriousainembabazi.io",
+            github: "https://github.com/gloriousainembabazi/gloriousainembabazi.io-1",
             live: "https://ainembabazi-glorious.vercel.app"
         },
         // Add more projects...
