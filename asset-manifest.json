@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/static/css/main.5255e666.css",
+    "main.js": "/static/js/main.9fc6d195.js",
+    "static/js/453.438d9e50.chunk.js": "/static/js/453.438d9e50.chunk.js",
+    "static/media/glorious.PNG": "/static/media/glorious.95c547283f88942a94b1.PNG",
+    "static/media/office-material2.jpg": "/static/media/office-material2.da8ca30b2e493504ce34.jpg",
+    "index.html": "/index.html",
+    "main.5255e666.css.map": "/static/css/main.5255e666.css.map",
+    "main.9fc6d195.js.map": "/static/js/main.9fc6d195.js.map",
+    "453.438d9e50.chunk.js.map": "/static/js/453.438d9e50.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5255e666.css",
+    "static/js/main.9fc6d195.js"
+  ]
+}
